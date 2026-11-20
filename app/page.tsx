@@ -3,6 +3,7 @@ import Header from "./components/header";
 import Navbar from "./components/navbar";
 import Slide from "./section/Slide";
 import ListCar from "./section/ListCar";
+import OurCompany from "./section/OurCompany";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Navbar/>
       <Slide/>
       <ListCar/>
+      <OurCompany/>
     </main>
   );
 }
