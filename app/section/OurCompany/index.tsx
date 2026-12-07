@@ -100,7 +100,10 @@ export default function OurCompany() {
                   );
                 });
               }}
-              onMouseLeave={(event) => event.currentTarget.pause()}
+              onMouseLeave={(event) => {
+                event.currentTarget.pause();
+                event.currentTarget.load();
+              }}
             >
               {video.sources.map((source) => (
                 <source src={source.src} type={source.type} key={source.src} />
