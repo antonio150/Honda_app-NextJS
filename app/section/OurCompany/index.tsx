@@ -9,17 +9,17 @@ const videos = [
     sources: [
       {
         src: "/media/Honda-Homepage/Videos/Homepage/MP4/Mobility_2019.mp4",
-        type: "video/mp4",
+        type: "video/mp4"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/OGV/Mobility_2019.webm",
-        type: "video/webm",
+        type: "video/webm"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/WEBM/Mobility.webm",
-        type: "video/webm",
-      },
-    ],
+        type: "video/webm"
+      }
+    ]
   },
   {
     title: "ENVIRONMENT",
@@ -29,17 +29,17 @@ const videos = [
     sources: [
       {
         src: "/media/Honda-Homepage/Videos/Homepage/MP4/Environment.mp4",
-        type: "video/mp4",
+        type: "video/mp4"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/OGV/Environment.ogv",
-        type: "video/ogg",
+        type: "video/ogg"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/WEBM/Environment.webm",
-        type: "video/webm",
-      },
-    ],
+        type: "video/webm"
+      }
+    ]
   },
   {
     title: "COMMUNITY",
@@ -49,17 +49,17 @@ const videos = [
     sources: [
       {
         src: "/media/Honda-Homepage/Videos/Homepage/MP4/Community.mp4",
-        type: "video/mp4",
+        type: "video/mp4"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/OGV/Community.ogv",
-        type: "video/ogg",
+        type: "video/ogg"
       },
       {
         src: "/media/Honda-Homepage/Videos/Homepage/WEBM/Community.webm",
-        type: "video/webm",
-      },
-    ],
+        type: "video/webm"
+      }
+    ]
   },
   {
     title: "SAFETY",
@@ -69,10 +69,10 @@ const videos = [
     sources: [
       {
         src: "/media/Honda-Homepage/Videos/Homepage/MP4/Safety.mp4",
-        type: "video/mp4",
-      },
-    ],
-  },
+        type: "video/mp4"
+      }
+    ]
+  }
 ];
 
 export default function OurCompany() {
@@ -96,24 +96,24 @@ export default function OurCompany() {
                 void event.currentTarget.play().catch((error: unknown) => {
                   console.error(
                     `Impossible de lire la vidéo ${video.title}.`,
-                    error,
+                    error
                   );
                 });
               }}
               onMouseLeave={(event) => event.currentTarget.pause()}
             >
               {video.sources.map((source) => (
-                <source
-                  src={source.src}
-                  type={source.type}
-                  key={source.src}
-                />
+                <source src={source.src} type={source.type} key={source.src} />
               ))}
               Votre navigateur ne supporte pas la vidéo.
             </video>
-            <div className="our-company-copy">
-              <h2>{video.title}</h2>
-              <p>{video.text}</p>
+
+            <div className="our-company-copy flex flex-col justify-between h-full ">
+              <h2 className="text-center flex-1 flex items-center justify-center">
+                {video.title}
+              </h2>
+
+              <p className="text-center w-full px-9">{video.text}</p>
             </div>
           </article>
         ))}

@@ -26,20 +26,23 @@ body {
 }
 
 .our-company {
-  padding: clamp(2rem, 5vw, 5rem) 1rem;
+  padding: clamp(2rem, 5vw, 2rem) 1rem;
+  background-color: var(--foreground);
 }
 
 .our-company-title {
   margin: 0 auto 1.5rem;
   max-width: 1000px;
-  font-size: clamp(1.75rem, 4vw, 3rem);
+  font-size: 25px;
   font-weight: 700;
+  text-align: center;
+  color: #0a0a0ac4;
 }
 
 .our-company-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: min(100%, 1000px);
+  /* width: min(100%, 1000px); */
   aspect-ratio: 1;
   margin: 0 auto;
   overflow: hidden;
@@ -68,8 +71,9 @@ body {
   justify-content: flex-end;
   padding: clamp(1rem, 3vw, 2.5rem);
   color: #fff;
-  background: linear-gradient(transparent 35%, rgb(0 0 0 / 75%));
+
   pointer-events: none;
+ 
 }
 
 .our-company-copy h2 {
