@@ -5,6 +5,7 @@ import Slide from "./section/Slide";
 import ListCar from "./section/ListCar";
 import OurCompany from "./section/OurCompany";
 import Dreams from "./section/Dreams";
+import WhatWeAreUpTo from "./section/WhatWeAreUpTo";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
       <ListCar/>
       <OurCompany/>
       <Dreams/>
+      <WhatWeAreUpTo/>
     </main>
   );
 }
