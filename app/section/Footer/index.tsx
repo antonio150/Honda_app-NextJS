@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronRight } from "lucide-react";
+import SocialNetwork from "../SocialNetwork";
 
 export default function Footer()
 {
@@ -250,6 +251,8 @@ export default function Footer()
                     {[donnee[3], donnee[4], donnee[5]].map(renderSection)}
                 </div>
             </div>
+
+            <SocialNetwork/>
         </footer>
     )
 }
