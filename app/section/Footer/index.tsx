@@ -1,7 +1,9 @@
 "use client";
 
 import { ChevronRight } from "lucide-react";
-import SocialNetwork from "../SocialNetwork";
+import SocialNetwork from "./SocialNetwork";
+import PrivacyLink from "./PrivacyLink";
+import Cookie from "./Cookie";
 
 export default function Footer()
 {
@@ -253,6 +255,8 @@ export default function Footer()
             </div>
 
             <SocialNetwork/>
+            <PrivacyLink/>
+            <Cookie/>
         </footer>
     )
 }
